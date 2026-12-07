@@ -1,0 +1,58 @@
+[
+  {
+    "mode": "bandwidth",
+    "p": 1,
+    "mb_per_process": 128,
+    "time": 0.004897049999271985,
+    "gb_per_s": 27.407873723967153
+  },
+  {
+    "mode": "bandwidth",
+    "p": 2,
+    "mb_per_process": 128,
+    "time": 0.006407350001609302,
+    "gb_per_s": 41.894926285059874
+  },
+  {
+    "mode": "bandwidth",
+    "p": 3,
+    "mb_per_process": 128,
+    "time": 0.008827800000290154,
+    "gb_per_s": 45.61195133405441
+  },
+  {
+    "mode": "bandwidth",
+    "p": 4,
+    "mb_per_process": 128,
+    "time": 0.012024950001432444,
+    "gb_per_s": 44.64641532281187
+  },
+  {
+    "mode": "bandwidth",
+    "p": 6,
+    "mb_per_process": 128,
+    "time": 0.01983520000067074,
+    "gb_per_s": 40.599861255382756
+  },
+  {
+    "mode": "bandwidth",
+    "p": 8,
+    "mb_per_process": 128,
+    "time": 0.029795099999319063,
+    "gb_per_s": 36.037530467242576
+  },
+  {
+    "mode": "bandwidth",
+    "p": 12,
+    "mb_per_process": 128,
+    "time": 0.04478595000182395,
+    "gb_per_s": 35.96245554542008
+  },
+  {
+    "mode": "bandwidth",
+    "p": 16,
+    "mb_per_process": 128,
+    "time": 0.0526472500005184,
+    "gb_per_s": 40.79004407597462
+  }
+]
